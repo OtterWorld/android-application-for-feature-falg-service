@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Feature Flag Client</string>
+    <string name="feature_flags_title">Feature Flags</string>
+    <string name="loading">Loading…</string>
+    <string name="error_loading">Error loading feature flags</string>
+    <string name="retry">Retry</string>
+    <string name="enabled">Enabled</string>
+    <string name="disabled">Disabled</string>
+    <string name="refresh">Refresh</string>
+</resources>
